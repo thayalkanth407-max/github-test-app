@@ -1,0 +1,136 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+header {
+  text-align: center;
+  background-color: brown;
+  width: 100%;
+  padding:0 0.25em;
+  align-items: grid;
+  
+}
+main{
+  color:blue;
+  text-align: center;
+  margin: 50px;
+  color:black;
+  text-size-adjust: 50px;
+}
+
+footer{
+  background-color:aliceblue;
+  color:steelblue;
+  text-align: center;
+  /* text-wrap: initial; */
+  /* padding: 50px; */
+  margin-bottom:initial;
+}
+form{
+text-align: center;
+margin: 100px;
+overflow: auto;
+}
+
+/* Trash Icon
+.trash-icon {
+  color: #ff4d4d;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+/* .trash-icon:hover {
+  color: #d11a2a;
+  transform: scale(1.2);
+}
+
+/* Click Effect */
+/* .trash-icon:active {
+  transform: scale(0.9);
+}
+
+/* Keyboard Focus 
+.trash-icon:focus {
+  outline: 2px solid #ff4d4d;
+  outline-offset: 3px;
+  border-radius: 4px; 
+} */ 
+
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background:scroll;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 400px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+.addform button {
+  width: 40px;
+  height: 40px;
+  background-color:deepskyblue;
+  border: none;
+  border-radius: 8px;
+  /* cursor: pointer; */
+  /* display: flex; */
+  /* align-items: center; */
+  /* justify-content: center; */
+  /* transition: background-color 0.3s ease, transform 0.2s ease; */
+}
+.plus-icon {
+  color: white;
+  font-size: 1.4rem;
+  transition: transform 0.2s ease;
+}
+.addform button:hover .plus-icon {
+  transform: rotate(90deg);
+}
+
+.addform {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+}
+ .addform label {
+  position:absolute;
+  left: -1000px;
+} 
+.addform input {
+  flex: 1;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.searchform {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+.searchform input {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px ;
+  font-size: 1rem;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
